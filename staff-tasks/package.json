@@ -1,0 +1,12 @@
+{
+  "name": "inspire-staff-tasks",
+  "version": "1.0.0",
+  "description": "Task assignment, follow-up and automatic reminders (email / WhatsApp / SMS) for school office staff",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node --no-warnings server.js",
+    "test": "node --no-warnings test.js"
+  }
+}
